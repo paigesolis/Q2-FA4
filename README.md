@@ -17,6 +17,12 @@ We are second-year BS Computer Science students working together on our software
 | Paige Solis | Student A | [@jposolis30@src.pshs.edu.ph](https://github.com/paigesolis) |
 | Kate Lopez | Student B | [@rkplopez30@src.pshs.edu.ph](https://github.com/rkplopez30-dict) |
 
+## Meeting Schedule
+| Day | Time |
+| --- | --- |
+| Tuesday | 1:35 PM – 2:25 PM |
+| Thursday | 1:35 PM – 2:25 PM |
+
 ## Contact
 
 Ask us questions through the Issues tab.
