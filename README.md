@@ -2,10 +2,18 @@
 
 # Solis & Lopez
 
+## Table of Contents
+- [About](#about)
+- [Members](#members)
+- [Meeting Schedule](#meeting-schedule)
+- [Contact](#contact)
+- [Learning Goals](#learning-goals)
+- [Tools We Use](#tools-we-use)
+
 ## About
 
 This project is for our Software Engineering course (9-Potassium) under Instructor Sir Kyle Enorio.
-=======
+
 
 We are second-year BS Computer Science students working together on our software development skills.
 
