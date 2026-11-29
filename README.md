@@ -10,7 +10,11 @@ This repository is for our branching and merge conflict activity.
 
 Ask us questions through the Issues tab.
 
+
 ## Learning Goals
 - Understand **Git branches** and pull requests
 - Learn how to resolve merge conflicts cleanly
 - Practice writing clear commit messages
+
+
+
