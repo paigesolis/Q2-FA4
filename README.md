@@ -6,6 +6,8 @@
 
 This repository is for our branching and merge conflict activity.
 
+## Members
+
 | Name | Role | GitHub Username |
 | --- | --- | --- |
 | Paige Solis | Student A | [@jposolis30@src.pshs.edu.ph](https://github.com/paigesolis) |
