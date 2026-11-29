@@ -3,8 +3,7 @@
 # Solis & Lopez
 
 ## About
-
-This repository is for our branching and merge conflict activity.
+This project is for our Software Engineering course (9-Potassium) under Instructor Sir Kyle Enorio.
 
 ## Members
 
