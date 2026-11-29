@@ -27,5 +27,10 @@ Ask us questions through the Issues tab.
 - Learn how to resolve merge conflicts cleanly
 - Practice writing clear commit messages
 
+## Tools We Use
+
+- GitHub
+- Visual Studio Code
+- Messenger
 
 
