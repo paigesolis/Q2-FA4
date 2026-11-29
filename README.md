@@ -4,7 +4,7 @@
 
 ## About
 
-This repository is for our branching and merge conflict activity.
+We are second-year BS Computer Science students working together on our software development skills.
 
 ## Members
 
